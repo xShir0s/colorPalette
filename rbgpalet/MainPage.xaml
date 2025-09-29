@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="rbgpalet.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout BackgroundColor="Cornsilk"
+            Padding="30,0"
+            Spacing="25">
+            <Border>
+                
+            <Label
+                WidthRequest="1400"
+                HeightRequest="100"
+                BackgroundColor="White"
+                x:Name="colorBox"
+                />
+            </Border>
+            <HorizontalStackLayout>
+            <Slider
+                x:Name="r"
+                ValueChanged="handleSlider"
+                Minimum="0"
+                Maximum="255"
+                WidthRequest="1300"
+                />
+                <Label
+                    x:Name="rLabel"
+                    Padding="20,0,0,0"
+                    Text="0"
+                    />
+            </HorizontalStackLayout>
+            <HorizontalStackLayout>
+                <Slider
+                x:Name="g"
+                ValueChanged="handleSlider"
+                Minimum="0"
+                Maximum="255"
+                WidthRequest="1300"
+                />
+                <Label
+                    x:Name="gLabel"
+                    Padding="20,0,0,0"
+                    Text="0"
+                    />
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <Slider
+                x:Name="b"
+                ValueChanged="handleSlider"
+                Minimum="0"
+                Maximum="255"
+                WidthRequest="1300"
+                />
+                    <Label
+                    x:Name="bLabel"
+                    Padding="20,0,0,0"
+                    Text="0"
+                    />
+                </HorizontalStackLayout>
+            <Button
+                BorderColor="LightGray"
+                BorderWidth="3"
+                WidthRequest="300"
+                CornerRadius="0"
+                TextColor="Black"
+                BackgroundColor="Orange"
+                Text="Pobierz"
+                Clicked="handleClick"
+                >
+                
+                
+            </Button>
+            <Label
+                BackgroundColor="White"
+                WidthRequest="300"
+                HorizontalTextAlignment="Center"
+                x:Name="Colors"
+                Text="255,255,255"
+                HeightRequest="50"
+                VerticalTextAlignment="Center"
+                />
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
